@@ -1,0 +1,13 @@
+{
+  "client": {
+    "entry": "./index.js",
+    "styles": ["./claude-style.css"],
+    "slots": [],
+    "publicConfig": {
+      "palette": "claude",
+      "attribute": "data-agh-claude-style"
+    },
+    "services": [],
+    "projections": []
+  }
+}

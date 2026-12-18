@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-claude-style",
+  "version": "0.23.4",
+  "canonicalId": "npm:dsh-claude-style@0.23.4",
+  "originRepo": "Nwflower/dsh-claude-style",
+  "sourceDigest": "sha256:9bd6ef28fa65c35c20b84d2b5a71a7ff31cfd81c7e9fcb400888539fb201c05c",
+  "candidateDigest": "sha256:d17b8fc2e3cb96ca88af4ec0175566b461b3f40b901af88cc4f75a1285d60054",
+  "updatedAt": "2026-12-18T22:38:43.657Z"
+}

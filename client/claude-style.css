@@ -1,0 +1,192 @@
+/* agh-claude-style 浏览器皮肤：把 Claude Code Desktop 的六套配色画到 AGH Web 界面上。
+   配色值取自上游 packages/client/src/theme/tokens.json 的 palette.cards，
+   明暗两态跟随系统外观；每个 palette id 都有一份浅色限定规则与一份深色媒体查询内的限定规则，
+   因此在 client/agnes.client.json 的 publicConfig.palette 里配置任意 id（claude、deepseek、
+   parchment、forest、dusk、rose）都能解析出完整的 --agh-claude-* 变量。 */
+
+/* Claude · claude */
+:root[data-agh-claude-style][data-agh-claude-palette="claude"] {
+  --agh-claude-accent: #d97757;
+  --agh-claude-canvas: #ffffff;
+  --agh-claude-label: #161616;
+  --agh-claude-code: #161616;
+  --agh-claude-link: #184f95;
+  --agh-claude-sidebar: #fafafa;
+  --agh-claude-bubble: #f4f2f3;
+  --agh-claude-radius: 12px;
+  --agh-claude-shadow: 0 1px 2px rgba(22, 22, 22, 0.06), 0 8px 24px rgba(22, 22, 22, 0.04);
+  color-scheme: light;
+}
+
+/* DeepSeek · deepseek */
+:root[data-agh-claude-style][data-agh-claude-palette="deepseek"] {
+  --agh-claude-accent: #4d6bfe;
+  --agh-claude-canvas: #fbfcff;
+  --agh-claude-label: #131416;
+  --agh-claude-code: #0f1115;
+  --agh-claude-link: #3b56d9;
+  --agh-claude-sidebar: #f7f9ff;
+  --agh-claude-bubble: #ecf0ff;
+  --agh-claude-radius: 12px;
+  --agh-claude-shadow: 0 1px 2px rgba(22, 22, 22, 0.06), 0 8px 24px rgba(22, 22, 22, 0.04);
+  color-scheme: light;
+}
+
+/* 羊皮纸 · parchment */
+:root[data-agh-claude-style][data-agh-claude-palette="parchment"] {
+  --agh-claude-accent: #b5673a;
+  --agh-claude-canvas: #f7f1e3;
+  --agh-claude-label: #100c04;
+  --agh-claude-code: #2a241c;
+  --agh-claude-link: #8f4a1c;
+  --agh-claude-radius: 12px;
+  --agh-claude-shadow: 0 1px 2px rgba(22, 22, 22, 0.06), 0 8px 24px rgba(22, 22, 22, 0.04);
+  color-scheme: light;
+}
+
+/* 森林 · forest */
+:root[data-agh-claude-style][data-agh-claude-palette="forest"] {
+  --agh-claude-accent: #3f8f6f;
+  --agh-claude-canvas: #f7fbf7;
+  --agh-claude-label: #101310;
+  --agh-claude-code: #14201a;
+  --agh-claude-link: #256b50;
+  --agh-claude-radius: 12px;
+  --agh-claude-shadow: 0 1px 2px rgba(22, 22, 22, 0.06), 0 8px 24px rgba(22, 22, 22, 0.04);
+  color-scheme: light;
+}
+
+/* 暮色 · dusk */
+:root[data-agh-claude-style][data-agh-claude-palette="dusk"] {
+  --agh-claude-accent: #8a6ae6;
+  --agh-claude-canvas: #faf8ff;
+  --agh-claude-label: #121116;
+  --agh-claude-code: #17132a;
+  --agh-claude-link: #5b3fc4;
+  --agh-claude-radius: 12px;
+  --agh-claude-shadow: 0 1px 2px rgba(22, 22, 22, 0.06), 0 8px 24px rgba(22, 22, 22, 0.04);
+  color-scheme: light;
+}
+
+/* 蔷薇 · rose */
+:root[data-agh-claude-style][data-agh-claude-palette="rose"] {
+  --agh-claude-accent: #d4577c;
+  --agh-claude-canvas: #fdf1f2;
+  --agh-claude-label: #140c0d;
+  --agh-claude-code: #24141a;
+  --agh-claude-link: #a8325a;
+  --agh-claude-radius: 12px;
+  --agh-claude-shadow: 0 1px 2px rgba(22, 22, 22, 0.06), 0 8px 24px rgba(22, 22, 22, 0.04);
+  color-scheme: light;
+}
+
+:root[data-agh-claude-style] {
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Claude · claude */
+  :root[data-agh-claude-style][data-agh-claude-palette="claude"] {
+    --agh-claude-accent: #d97757;
+    --agh-claude-canvas: #191919;
+    --agh-claude-label: #fdfdfd;
+    --agh-claude-code: #fdfdfd;
+    --agh-claude-link: #8ab4f8;
+    --agh-claude-sidebar: #1f1f1f;
+    --agh-claude-bubble: rgba(255, 255, 255, 0.06);
+    --agh-claude-radius: 12px;
+    --agh-claude-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+    color-scheme: dark;
+  }
+
+  /* DeepSeek · deepseek */
+  :root[data-agh-claude-style][data-agh-claude-palette="deepseek"] {
+    --agh-claude-accent: #4d6bfe;
+    --agh-claude-canvas: #13161d;
+    --agh-claude-label: #f4f9ff;
+    --agh-claude-code: #eef1f8;
+    --agh-claude-link: #8fa4ff;
+    --agh-claude-sidebar: #13161d;
+    --agh-claude-bubble: #262b36;
+    --agh-claude-radius: 12px;
+    --agh-claude-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+    color-scheme: dark;
+  }
+
+  /* 羊皮纸 · parchment */
+  :root[data-agh-claude-style][data-agh-claude-palette="parchment"] {
+    --agh-claude-accent: #b5673a;
+    --agh-claude-canvas: #1d1a16;
+    --agh-claude-label: #fffef9;
+    --agh-claude-code: #f3ecdf;
+    --agh-claude-link: #e3a676;
+    --agh-claude-radius: 12px;
+    --agh-claude-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+    color-scheme: dark;
+  }
+
+  /* 森林 · forest */
+  :root[data-agh-claude-style][data-agh-claude-palette="forest"] {
+    --agh-claude-accent: #3f8f6f;
+    --agh-claude-canvas: #151a17;
+    --agh-claude-label: #f7fffa;
+    --agh-claude-code: #e9f2ec;
+    --agh-claude-link: #7fcfae;
+    --agh-claude-radius: 12px;
+    --agh-claude-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+    color-scheme: dark;
+  }
+
+  /* 暮色 · dusk */
+  :root[data-agh-claude-style][data-agh-claude-palette="dusk"] {
+    --agh-claude-accent: #8a6ae6;
+    --agh-claude-canvas: #18161f;
+    --agh-claude-label: #fcf9ff;
+    --agh-claude-code: #efecfa;
+    --agh-claude-link: #b3a1ff;
+    --agh-claude-radius: 12px;
+    --agh-claude-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+    color-scheme: dark;
+  }
+
+  /* 蔷薇 · rose */
+  :root[data-agh-claude-style][data-agh-claude-palette="rose"] {
+    --agh-claude-accent: #d4577c;
+    --agh-claude-canvas: #1d1618;
+    --agh-claude-label: #fff9fc;
+    --agh-claude-code: #f8ecef;
+    --agh-claude-link: #f29bb4;
+    --agh-claude-radius: 12px;
+    --agh-claude-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+    color-scheme: dark;
+  }
+}
+
+:root[data-agh-claude-style] body,
+:root[data-agh-claude-style] #root {
+  background-color: var(--agh-claude-canvas);
+  color: var(--agh-claude-label);
+}
+
+:root[data-agh-claude-style] a {
+  color: var(--agh-claude-link);
+}
+
+:root[data-agh-claude-style] code,
+:root[data-agh-claude-style] pre {
+  color: var(--agh-claude-code);
+}
+
+/* 强调色只用在可交互的焦点与主按钮上，避免整页换色影响可读性。 */
+:root[data-agh-claude-style] :focus-visible {
+  outline: 2px solid var(--agh-claude-accent);
+  outline-offset: 2px;
+}
+
+:root[data-agh-claude-style] button[data-variant="primary"],
+:root[data-agh-claude-style] [data-role="primary-action"] {
+  background-color: var(--agh-claude-accent);
+  color: #ffffff;
+  border-radius: var(--agh-claude-radius);
+  box-shadow: var(--agh-claude-shadow);
+}

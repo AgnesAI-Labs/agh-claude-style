@@ -1,0 +1,79 @@
+{
+  "name": "agh-claude-style",
+  "version": "0.23.4",
+  "description": "Claude Code Desktop 风格配色主题：AGH Web 界面的六套配色方案、皮肤 CSS 与主题工具",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nwflower",
+  "exports": "./index.mjs",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "palettes.json",
+    "client/agnes.client.json",
+    "client/index.js",
+    "client/claude-style.css",
+    "skills/**/SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "keywords": [
+    "agh-plugin",
+    "theme",
+    "palette",
+    "claude",
+    "claude-code",
+    "desktop-theme",
+    "web-ui"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Claude 风格主题",
+          "summary": "六套 Claude Code Desktop 风格配色方案与皮肤 CSS，供 AGH Web 界面套用。",
+          "description": "把 claude-style 的配色方案（Claude、DeepSeek、羊皮纸、森林、暮色、蔷薇）整理为 AGH 社区插件：两个只读工具输出配色清单与可直接粘贴的 CSS 变量，一份技能说明如何套用与自定义配色，另带一份随包发布的浏览器皮肤样式。",
+          "locales": {
+            "en": {
+              "displayName": "Claude style theme",
+              "summary": "Six Claude Code Desktop palettes plus a skin stylesheet for the AGH web UI.",
+              "description": "Bundles the Claude, DeepSeek, Parchment, Forest, Dusk and Rose palettes as AGH tools and a skill, with a browser skin stylesheet shipped alongside."
+            }
+          }
+        }
+      }
+    ],
+    "clientDescriptors": [
+      {
+        "rowId": "ext:agh-claude-style/main",
+        "path": "./client/agnes.client.json"
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills",
+      "ui"
+    ],
+    "metadata": {
+      "displayName": "Claude 风格主题",
+      "summary": "六套 Claude Code Desktop 风格配色方案与皮肤 CSS，供 AGH Web 界面套用。",
+      "description": "把 claude-style 的配色方案（Claude、DeepSeek、羊皮纸、森林、暮色、蔷薇）整理为 AGH 社区插件：两个只读工具输出配色清单与可直接粘贴的 CSS 变量，一份技能说明如何套用与自定义配色，另带一份随包发布的浏览器皮肤样式。",
+      "locales": {
+        "en": {
+          "displayName": "Claude style theme",
+          "summary": "Six Claude Code Desktop palettes plus a skin stylesheet for the AGH web UI.",
+          "description": "Bundles the Claude, DeepSeek, Parchment, Forest, Dusk and Rose palettes as AGH tools and a skill, with a browser skin stylesheet shipped alongside."
+        }
+      }
+    }
+  }
+}
